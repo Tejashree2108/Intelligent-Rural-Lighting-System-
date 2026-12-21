@@ -1,0 +1,28 @@
+INTELLIGENT RURAL LIGHTING SYSTEM
+COMPONENTS LIST
+
+1. Arduino Uno or Arduino Nano - 1
+2. LDR sensor module - 1
+3. PIR motion sensor (HC-SR501 or equivalent) - 1
+4. Low-voltage DC LED lamp or LED strip - 1
+5. Logic-level N-channel MOSFET module/driver suitable for the LED - 1
+6. Suitable low-voltage DC power supply for the LED - 1
+7. Jumper wires - as required
+8. Breadboard or prototype board - 1
+9. USB cable for Arduino programming - 1
+10. Optional: solar panel, charge controller and suitable battery for a later version
+
+CONNECTION SUMMARY
+- LDR VCC -> Arduino 5V (check module rating)
+- LDR GND -> Arduino GND
+- LDR AO -> Arduino A0
+- PIR VCC -> supply specified by the PIR module
+- PIR GND -> Arduino GND
+- PIR OUT -> Arduino D2
+- MOSFET driver signal/gate input -> Arduino D9 (PWM)
+- LED -> suitable low-voltage supply through the MOSFET driver
+
+Use a common ground between the Arduino and the low-voltage LED driver where
+required by the driver design. Do not power a high-current LED directly from
+an Arduino pin. Keep all wiring insulated and use only low-voltage DC for
+the prototype.
